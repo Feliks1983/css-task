@@ -5,14 +5,14 @@ body{
 }
 
 @font-face {
-  font-family: BarlowCondensed-ExtraLight;
-  src: url('./shrift/BarlowCondensed-ExtraLight.otf') format('opentype');
+  font-family: Barlow Medium;
+  src: url('./fonts/Barlow-Medium.otf') format('opentype');
 }
 
 .main{
   display: inline-flex;
   flex-wrap: wrap;
-  font-family: Barlow Condensed ExtraLight, sans-serif;
+  font-family: Barlow Medium;
   width: 1600px;
   height: 1200px;
   background-color: #EFF6FF;
@@ -33,40 +33,11 @@ body{
   height: 1000px;
 }
 
-.text_iinto-big {
+.img-logo {
   position: absolute;
-  top: 94px;
-  left: 127px;
-  width: 50px;
+  left: 89px;
+  top: 143px;
+  width: 218px;
   height: 28px;
-  font-size: 40px;
-  color: #FFFFFF;
   z-index: 1;
-}
-
-.text_iinto-big p span {
-  position: absolute;
-  top: 40px;
-  left: 69px;
-  width: 50px;
-  height: 28px;
-  font-size: 40px;
-  color: #FFFFFF;
-}
-
-.text_iinto-small {
-  position: absolute;
-  left: 225px;
-  top: 133px;
-  font-size: 12px;
-  color: #FFFFFF;
-  z-index: 1;
-}
-
-.text_iinto-small p span {
-  position: absolute;
-  left: 0px;
-  top: 22px;
-  font-size: 12px;
-  color: #FFFFFF;
 }
